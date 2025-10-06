@@ -1,0 +1,32 @@
+# Interner Blick
+
+* Neues Repo anlegen
+
+* Datei erstellen
+
+* Auflisten des Git-Ordners
+
+* Zeigen des Hashes
+
+* Commiten der Datei
+
+* Zeigen des Git-Ordners
+
+* Zeigen der neue Hashes -- Demo der unterschiedlichen Hashes!
+
+* Befehle zum Untersuchen von git (das sind interne Befehle und nicht zur allg. Verwendung gedacht!)
+
+  - git ls-files: Listet die Dateien im Repo auf
+  - git ls-files --stage  liefert zusätzlich hash 
+  - git hash-object <datei> liefert auch Hash
+
+  - git log
+  - git log --oneline
+
+  - git cat-file -t <HASH>  liefert den Typ des Git-Objekts (z.B. Commit)
+  - git cat-file -p <HASH>  liefert (prettyprint) Details über das Objekt
+
+  Die P-Variante auf einen Commit angewendet liefert den Hash des damit verbundenen Tree.
+  Mit P auf diesen Tree bekommt man die Datei-Daten (quasi wie ein ls im Filesystem)
+
+
